@@ -2,16 +2,14 @@
 
 @section('content')
 
-<h2 class="text-2xl font-bold mb-4">Upload Study Material</h2>
+<h2 class="text-2xl font-bold mb-6">Upload Study Material</h2>
 
-<div class="bg-white p-6 rounded shadow">
+<div class="bg-[#111827] p-6 rounded-xl">
+    <input type="file" class="mb-4 text-white">
 
-    <input type="file" class="mb-4">
-
-    <button class="bg-blue-600 text-white px-4 py-2 rounded">
+    <button class="bg-[#6c63ff] px-4 py-2 rounded">
         Upload
     </button>
-
 </div>
 
 @endsection

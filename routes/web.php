@@ -26,6 +26,10 @@ Route::get('/quiz', function () {
 Route::get('/results', function () {
     return view('results');
 });
+Route::get('/register', function () {
+    return view('register');
+});
+
 
 Route::get('/', fn() => view('login'));
 Route::get('/dashboard', fn() => view('dashboard'));
